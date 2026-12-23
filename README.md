@@ -19,15 +19,11 @@ Lo más cómodo es usar este repositorio para ver el código completo y copiarlo
 
 | Píldora | Archivo | Qué hace |
 |---|---|---|
-| 04 | `primer_codigo.ino` | Primer código con los tres LED |
-| 05 | `pulsador.ino` | Los LED se encienden mientras pulsas el botón |
-| 05 | `flanco.ino` | Cada pulsación enciende o apaga los LED |
-| 05 | `minisemaforo.ino` | Semáforo que cambia al pulsar el botón |
-| 06 | `leer_potenciometro.ino` | Muestra el valor del potenciómetro en el monitor serie |
-| 06 | `potenciometro.ino` | Enciende más o menos LED según el potenciómetro |
-| 07 | `tres_brillos.ino` | Tres LED con distinto brillo usando PWM |
-| 08 | `semaforo_funciones.ino` | El semáforo, ordenado con funciones |
-| 08 | `semaforo_muneco.ino` | El semáforo con un muñeco que camina en la matriz de LED |
+| 04 | [04_LEDs.ino](04_LEDs.ino) | Enciende tres LED por turnos |
+| 05 | [05_INPUT_minisemaforo.ino](05_INPUT_minisemaforo.ino) | Botón, interruptor y minisemáforo |
+| 06 | [06_PIN_analogico.ino](06_PIN_analogico.ino) | Enciende los LED según el potenciómetro |
+| 07 | [07_PWM.ino](07_PWM.ino) | Cambia el brillo de los LED con PWM |
+| 08 | [08_FUNCIONES_semaforo.ino](08_FUNCIONES_semaforo.ino) | Semáforo con funciones y muñeco en la matriz de LED |
 
 ## Material
 
@@ -37,7 +33,6 @@ Lo más cómodo es usar este repositorio para ver el código completo y copiarlo
 - 3 resistencias de 470 Ω para los LED
 - 1 pulsador y 1 resistencia de 10 kΩ
 - 1 potenciómetro
-
 
 ## ¿Te ha servido?
 
